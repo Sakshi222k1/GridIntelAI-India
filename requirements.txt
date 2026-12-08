@@ -1,0 +1,11 @@
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+requests>=2.31
+streamlit>=1.35
+plotly>=5.20
+google-genai>=1.0.0
+matplotlib>=3.8
+
+holidays>=0.60
+openpyxl>=3.1

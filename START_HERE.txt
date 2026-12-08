@@ -1,0 +1,7 @@
+GridIntel AI V4
+Open Anaconda Prompt in this folder (the folder containing app.py).
+Run: python -m streamlit run app.py
+If dependencies are missing: python -m pip install -r requirements.txt
+Upload the original India demand CSV from FINAL_PROJECT/Data.
+Use the same settings as V3 for comparable results. API key is optional and must be supplied privately.
+V4 changes app.py and adds a Streamlit theme; engine and model files are unchanged.
